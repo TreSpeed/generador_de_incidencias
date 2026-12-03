@@ -2,8 +2,8 @@
 
 ## 1. Generación por categoría
 
-- [ ] 1.1 Separar las gramáticas de Hardware, Red y Software en `incidencias.js`, conectar el selector a la categoría de generación y mantener `Aventura` genérico; verificar en el navegador que cada categoría produce tickets de su tipo, que `Todas` permite las tres y que cambiar el selector no genera un ticket.
-- [ ] 1.2 Publicar esta unidad ejecutando `git add .`, `git commit -m "Add incident category generation"` y `git push origin main`; verificar que el commit existe y que la publicación termina correctamente.
+- [x] 1.1 Separar las gramáticas de Hardware, Red y Software en `incidencias.js`, conectar el selector a la categoría de generación y mantener `Aventura` genérico; verificar en el navegador que cada categoría produce tickets de su tipo, que `Todas` permite las tres y que cambiar el selector no genera un ticket.
+- [x] 1.2 Publicar esta unidad ejecutando `git add .`, `git commit -m "feat: completar tarea 1"` y `git push origin main`; verificar que el commit existe y que la publicación termina correctamente.
 
 ## 2. Historial de sesión
 

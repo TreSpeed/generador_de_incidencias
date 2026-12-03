@@ -49,6 +49,21 @@
       display: flex;
       align-items: center;
     }
+    .categoria-control {
+      display: grid;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .categoria-control label { color: #cbd5e1; font-weight: 600; }
+    #categoria-incidencia {
+      width: 100%;
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid #475569;
+      padding: 0.75rem;
+      font-size: 1rem;
+      border-radius: 8px;
+    }
     button {
       width: 100%;
       background: #2563eb;
@@ -69,6 +84,15 @@
     <div class="header">
       <span class="dot"></span>
       <h1>CAU / Soporte Técnico — Generador de Incidencias</h1>
+    </div>
+    <div class="categoria-control">
+      <label for="categoria-incidencia">Categoría</label>
+      <select id="categoria-incidencia">
+        <option value="todas">Todas</option>
+        <option value="hardware">Hardware</option>
+        <option value="red">Red</option>
+        <option value="software">Software</option>
+      </select>
     </div>
     <p id="ticket-salida">Generando ticket...</p>
     <button id="btn-generar">Nueva incidencia</button>
