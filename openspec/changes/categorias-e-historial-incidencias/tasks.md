@@ -7,7 +7,7 @@
 
 ## 2. Historial de sesión
 
-- [ ] 2.1 Añadir en `index.html` la lista del historial y la acción para limpiarlo, e implementar en `incidencias.js` el historial en memoria limitado a cinco; verificar en el navegador el orden, la eliminación de la sexta incidencia más antigua, el estado vacío al limpiar y el reinicio tras recargar.
+- [x] 2.1 Añadir en `index.html` la lista del historial y la acción para limpiarlo, e implementar en `incidencias.js` el historial en memoria limitado a cinco; verificar en el navegador el orden, la eliminación de la sexta incidencia más antigua, el estado vacío al limpiar y el reinicio tras recargar.
 - [ ] 2.2 Publicar esta unidad ejecutando `git add .`, `git commit -m "Add recent incident history"` y `git push origin main`; verificar que el commit existe y que la publicación termina correctamente.
 
 ## 3. Verificación integrada

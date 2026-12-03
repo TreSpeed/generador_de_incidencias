@@ -1,5 +1,7 @@
 const prioridades = ["BAJA", "MEDIA", "ALTA", "CRÍTICA"];
 const plantillaIncidencia = "[#prioridad#] #equipo# #sintoma# #contexto#.";
+const MAX_HISTORIAL = 5;
+const historialIncidencias = [];
 
 const gramaticasPorCategoria = {
   hardware: {
@@ -61,7 +63,21 @@ const gramaticasPorCategoria = {
   }
 };
 
-function generarIncidencia() {
+function renderizarHistorial() {
+  const listaHistorial = document.getElementById("historial-incidencias");
+  const estadoVacio = document.getElementById("historial-vacio");
+
+  listaHistorial.replaceChildren();
+  estadoVacio.hidden = historialIncidencias.length > 0;
+
+  historialIncidencias.forEach((incidencia) => {
+    const elemento = document.createElement("li");
+    elemento.textContent = incidencia;
+    listaHistorial.appendChild(elemento);
+  });
+}
+
+function generarIncidencia(guardarEnHistorial = true) {
   const selectorCategoria = document.getElementById("categoria-incidencia");
   const categoriaSeleccionada = selectorCategoria.value;
   const categorias = Object.keys(gramaticasPorCategoria);
@@ -81,6 +97,14 @@ function generarIncidencia() {
   if (salida) {
     salida.textContent = incidencia;
   }
+
+  if (guardarEnHistorial) {
+    historialIncidencias.unshift(incidencia);
+    if (historialIncidencias.length > MAX_HISTORIAL) {
+      historialIncidencias.pop();
+    }
+    renderizarHistorial();
+  }
 }
 
 const botonGenerar = document.getElementById("btn-generar");
@@ -88,4 +112,13 @@ if (botonGenerar) {
   botonGenerar.addEventListener("click", generarIncidencia);
 }
 
-generarIncidencia();
+const botonLimpiarHistorial = document.getElementById("btn-limpiar-historial");
+if (botonLimpiarHistorial) {
+  botonLimpiarHistorial.addEventListener("click", () => {
+    historialIncidencias.length = 0;
+    renderizarHistorial();
+  });
+}
+
+renderizarHistorial();
+generarIncidencia(false);

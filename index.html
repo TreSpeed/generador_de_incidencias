@@ -64,6 +64,38 @@
       font-size: 1rem;
       border-radius: 8px;
     }
+    .historial {
+      margin-top: 1.5rem;
+    }
+    .historial-cabecera {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+    }
+    .historial-cabecera h2 {
+      font-size: 1rem;
+      color: #e2e8f0;
+    }
+    #historial-incidencias {
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+    #historial-incidencias li {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 0.75rem;
+      color: #cbd5e1;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      line-height: 1.5;
+    }
+    #historial-vacio {
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
     button {
       width: 100%;
       background: #2563eb;
@@ -77,6 +109,13 @@
       transition: background 0.2s;
     }
     button:hover { background: #3b82f6; }
+    #btn-limpiar-historial {
+      width: auto;
+      background: #475569;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.875rem;
+    }
+    #btn-limpiar-historial:hover { background: #64748b; }
   </style>
 </head>
 <body>
@@ -96,6 +135,14 @@
     </div>
     <p id="ticket-salida">Generando ticket...</p>
     <button id="btn-generar">Nueva incidencia</button>
+    <section class="historial" aria-labelledby="titulo-historial">
+      <div class="historial-cabecera">
+        <h2 id="titulo-historial">Historial de sesión</h2>
+        <button id="btn-limpiar-historial" type="button">Limpiar historial</button>
+      </div>
+      <p id="historial-vacio" role="status">No hay incidencias en esta sesión.</p>
+      <ul id="historial-incidencias" aria-live="polite"></ul>
+    </section>
   </div>
 
   <script src="aventura.js"></script>
