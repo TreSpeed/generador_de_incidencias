@@ -13,4 +13,4 @@
 ## 3. Verificación integrada
 
 - [x] 3.1 Recorrer el flujo completo de generación y limpieza con cada categoría y `Todas`; verificar que la salida actual se conserva, el historial nunca supera cinco entradas, recargar lo vacía y la consola del navegador no muestra errores.
-- [ ] 3.2 Publicar esta unidad ejecutando `git add .`, `git commit -m "Verify incident category and history flow"` y `git push origin main`; verificar que el commit existe y que la publicación termina correctamente.
+- [x] 3.2 Publicar esta unidad ejecutando `git add .`, `git commit -m "Verify incident category and history flow"` y `git push origin main`; verificar que el commit existe y que la publicación termina correctamente.
