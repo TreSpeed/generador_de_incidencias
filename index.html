@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generador de Incidencias - Soporte Técnico</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .panel {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 2rem;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.45);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #334155;
+    }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: #10b981; }
+    h1 { font-size: 1.15rem; color: #e2e8f0; letter-spacing: 0.5px; }
+    #ticket-salida {
+      background: #0f172a;
+      border-left: 4px solid #f59e0b;
+      padding: 1.25rem;
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #fef3c7;
+      margin-bottom: 1.5rem;
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+    }
+    button {
+      width: 100%;
+      background: #2563eb;
+      color: #ffffff;
+      border: none;
+      padding: 0.85rem;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover { background: #3b82f6; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <div class="header">
+      <span class="dot"></span>
+      <h1>CAU / Soporte Técnico — Generador de Incidencias</h1>
+    </div>
+    <p id="ticket-salida">Generando ticket...</p>
+    <button id="btn-generar">Nueva incidencia</button>
+  </div>
+
+  <script src="aventura.js"></script>
+  <script src="incidencias.js"></script>
+</body>
+</html>
