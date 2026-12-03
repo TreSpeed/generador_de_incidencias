@@ -30,3 +30,6 @@ schema: spec-driven
 #     archive:
 #       guidance:
 #         - Summarize the archive outcome before finishing
+rules:
+  tasks:
+    - "Incluir como subtarea final de cada tarea: ejecutar `git add .`, `git commit -m \"...\"` y `git push origin main`."
